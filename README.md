@@ -91,8 +91,9 @@ This project is open-source and available under the **MIT License**.
 **Alireza (alirezz2030)**  
 Python & Django Developer | Data Analysis  
 GitHub: [github.com/alirezz2030](https://github.com/alirezz2030)  
-LinkedIn: [linkedin.com/in/NarimanNamjo](https://linkedin.com/in/NarimanNamjo)
+LinkedIn: [www.linkedin.com/in/narimannamjo](https://www.www.linkedin.com/in/narimannamjo)
 
 ## 🔗 Share
 
 [![Share on LinkedIn](https://img.shields.io/badge/Share%20on-LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/shareArticle?mini=true&url=https://github.com/alirezz2030/Portfolio&title=Portfolio%20Website&summary=A%20Django-based%20personal%20portfolio%20website%20to%20showcase%20projects%2C%20blog%20posts%2C%20and%20contact%20form.&source=https://github.com/alirezz2030)
+
